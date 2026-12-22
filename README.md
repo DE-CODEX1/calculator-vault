@@ -1,12 +1,10 @@
 <div align="center">
 
-  <!-- Tomar logo upload kore tar link ekhane boshabe -->
   <img src="assets/app-logo.png" alt="Smart Calc Logo" width="110" height="110" />
 
   <h1>Smart Calc — Calculator Vault</h1>
   <p><strong>A sleek Android calculator with a hidden, on-device encrypted vault.</strong></p>
 
-  <!-- Professional Badges -->
   <p>
     <a href="https://github.com/DE-CODEX1/smart-calc-releases/releases/latest">
       <img src="https://img.shields.io/github/v/release/DE-CODEX1/smart-calc-releases?color=06B6D4&label=Version&style=flat-square" alt="Latest Release" />
@@ -36,8 +34,6 @@
 | Calculator | Private Vault | Media Viewer |
 | :---: | :---: | :---: |
 | <img src="assets/screen-calc.png" width="220" alt="Calculator Screen" /> | <img src="assets/screen-vault.png" width="220" alt="Vault Screen" /> | <img src="assets/screen-viewer.png" width="220" alt="Media Viewer" /> |
-
-*(Repo-te `assets/` nam-e folder baniye ei chobi-gulo upload kore dilei auto dekha jabe.)*
 
 ---
 
