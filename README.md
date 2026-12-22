@@ -1,22 +1,22 @@
 <div align="center">
 
-  <img src="assets/app-logo.png" alt="Smart Calc Logo" width="110" height="110" />
+  <img src="1000028822.png" alt="Smart Calc Logo" width="110" height="110" />
 
   <h1>Smart Calc — Calculator Vault</h1>
   <p><strong>A sleek Android calculator with a hidden, on-device encrypted vault.</strong></p>
 
   <p>
-    <a href="https://github.com/DE-CODEX1/smart-calc-releases/releases/latest">
-      <img src="https://img.shields.io/github/v/release/DE-CODEX1/smart-calc-releases?color=06B6D4&label=Version&style=flat-square" alt="Latest Release" />
+    <a href="https://github.com/DE-CODEX1/calculator-vault/releases/latest">
+      <img src="https://img.shields.io/github/v/release/DE-CODEX1/calculator-vault?color=06B6D4&label=Version&style=flat-square" alt="Latest Release" />
     </a>
     <img src="https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Platform Android" />
-    <a href="https://github.com/DE-CODEX1/smart-calc-releases/releases">
-      <img src="https://img.shields.io/github/downloads/DE-CODEX1/smart-calc-releases/total?color=2563EB&label=Downloads&style=flat-square" alt="Downloads" />
+    <a href="https://github.com/DE-CODEX1/calculator-vault/releases">
+      <img src="https://img.shields.io/github/downloads/DE-CODEX1/calculator-vault/total?color=2563EB&label=Downloads&style=flat-square" alt="Downloads" />
     </a>
   </p>
 
   <p>
-    <a href="https://github.com/DE-CODEX1/smart-calc-releases/releases/latest"><strong>⬇ Download Latest APK</strong></a>
+    <a href="https://github.com/DE-CODEX1/calculator-vault/releases/latest"><strong>⬇ Download Latest APK</strong></a>
     •
     <a href="#features">Features</a>
     •
@@ -29,14 +29,6 @@
 
 ---
 
-## Screenshots
-
-| Calculator | Private Vault | Media Viewer |
-| :---: | :---: | :---: |
-| <img src="assets/screen-calc.png" width="220" alt="Calculator Screen" /> | <img src="assets/screen-vault.png" width="220" alt="Vault Screen" /> | <img src="assets/screen-viewer.png" width="220" alt="Media Viewer" /> |
-
----
-
 ## Features
 - **Full-Featured Calculator** — Clean modern UI for everyday & scientific math.
 - **Hidden Private Vault** — Enter your secret PIN inside the calculator to unlock.
@@ -46,7 +38,7 @@
 - **OTA Auto-Updates** — In-app notifications whenever a new release is published.
 
 ## Installation
-1. Download the latest **`app-release.apk`** from the [Releases](https://github.com/DE-CODEX1/smart-calc-releases/releases/latest) page.
+1. Download the latest **`app-release.apk`** from the [Releases](https://github.com/DE-CODEX1/calculator-vault/releases/latest) page.
 2. Open the APK on your Android device and allow *Install from unknown sources* if prompted.
 3. Open **Smart Calc**, set your secret PIN, and you're ready to go.
 
