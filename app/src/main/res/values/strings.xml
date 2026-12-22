@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CalcVault</string>
+    <string name="vault_title">CalcVault</string>
+    <string name="logo_content_description">CalcVault logo</string>
+</resources>

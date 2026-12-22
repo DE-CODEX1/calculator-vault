@@ -1,0 +1,6 @@
+{
+  "name": "CalcVault",
+  "description": "Private PIN-locked vault disguised as a clean calculator for storing notes, photos, and logins locally on your device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

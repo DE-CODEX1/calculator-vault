@@ -1,0 +1,98 @@
+{
+  "entities": {
+    "UserAccountProfile": {
+      "title": "User Account Profile",
+      "description": "Private account metadata and encrypted vault summary counts owned by the signed-in Google user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase UID owning this profile."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Display name from Google account (1 to 80 characters)."
+        },
+        "email": {
+          "type": "string",
+          "description": "Email address from Google account (0 to 160 characters)."
+        },
+        "notesCount": {
+          "type": "integer",
+          "description": "Count of backed-up notes."
+        },
+        "contactsCount": {
+          "type": "integer",
+          "description": "Count of local contacts summary."
+        },
+        "secretsCount": {
+          "type": "integer",
+          "description": "Count of local saved logins summary."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when profile was first created (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last sync update (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["userId", "displayName", "email", "notesCount", "contactsCount", "secretsCount", "createdAt", "updatedAt"]
+    },
+    "CloudVaultNote": {
+      "title": "Cloud Vault Note",
+      "description": "User-owned note backup stored privately under the user's Firestore subcollection.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase UID owning this note."
+        },
+        "title": {
+          "type": "string",
+          "description": "Note title (1 to 120 characters)."
+        },
+        "content": {
+          "type": "string",
+          "description": "Note body text (0 to 10000 characters)."
+        },
+        "category": {
+          "type": "string",
+          "description": "Note category label (1 to 40 characters)."
+        },
+        "pinned": {
+          "type": "boolean",
+          "description": "Whether the note is pinned."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the cloud backup record was created (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the cloud backup record was last updated (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["userId", "title", "content", "category", "pinned", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserAccountProfile"
+      },
+      "description": "Private user account profile owned strictly by userId."
+    },
+    "/users/{userId}/notes/{noteId}": {
+      "schema": {
+        "$ref": "#/entities/CloudVaultNote"
+      },
+      "description": "Private backed-up notes owned strictly by userId."
+    }
+  }
+}
