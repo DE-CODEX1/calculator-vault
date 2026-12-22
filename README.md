@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="1000028822.png" alt="Smart Calc Logo" width="110" height="110" />
+  <img src="1797958934896.png" alt="Smart Calc Logo" width="110" height="110" />
 
   <h1>Smart Calc — Calculator Vault</h1>
   <p><strong>A sleek Android calculator with a hidden, on-device encrypted vault.</strong></p>
